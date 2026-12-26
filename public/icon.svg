@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0F2B46" />
+  <rect x="10" y="10" width="108" height="108" rx="22" stroke="#1E4B73" stroke-width="2" />
+  <!-- Shield emblem -->
+  <path
+    d="M64 22L94 34V61C94 81.5 80.7 97.6 64 106C47.3 97.6 34 81.5 34 61V34L64 22Z"
+    fill="#153B5E"
+    stroke="#C8A24B"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <!-- Step/promotion ascending bars -->
+  <rect x="47" y="68" width="8" height="16" rx="2" fill="#E6EEF6" />
+  <rect x="60" y="56" width="8" height="28" rx="2" fill="#E6EEF6" />
+  <rect x="73" y="44" width="8" height="40" rx="2" fill="#18A37E" />
+  <!-- Subtle upward check / chevron -->
+  <path
+    d="M46 53L60 40L72 48L84 36"
+    stroke="#C8A24B"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
